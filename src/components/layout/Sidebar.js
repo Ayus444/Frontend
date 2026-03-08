@@ -1,8 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { useAuth } from '../context/AuthContext';
-import { formatFileSize, getStoragePercentage, getStorageColor } from '../utils/helpers';
-
+import { useAuth } from '../../context/AuthContext';
+import { formatFileSize, getStoragePercentage, getStorageColor } from '../../utils/helpers';
 const NAV_ITEMS = [
   { id: 'all', icon: '🏠', label: 'All Files' },
   { id: 'images', icon: '🖼️', label: 'Images', color: '#f59e0b' },
